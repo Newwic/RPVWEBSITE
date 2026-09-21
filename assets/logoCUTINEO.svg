@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">CUTINEO</title>
+  <desc id="desc">CUTINEO surface finishing solutions</desc>
+  <rect width="180" height="180" rx="28" fill="#f4f8f5"/>
+  <g fill="none" stroke="#238636" stroke-width="14" stroke-linecap="round">
+    <path d="M121 42a55 55 0 1 0 0 96"/>
+    <path d="M118 68h34M118 112h34" stroke="#17251d" opacity=".72"/>
+  </g>
+</svg>

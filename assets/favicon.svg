@@ -1,3 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <text x="-18" y="244" fill="#43ad2f" font-family="Georgia, 'Times New Roman', serif" font-size="310" font-weight="900">R</text>
+  <rect width="256" height="256" rx="48" fill="#f4f8f5"/>
+  <path d="M184 71a79 79 0 1 0 0 114" fill="none" stroke="#238636" stroke-width="28" stroke-linecap="round"/>
+  <path d="M174 104h46M174 152h46" fill="none" stroke="#17251d" stroke-width="14" stroke-linecap="round"/>
 </svg>

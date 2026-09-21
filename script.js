@@ -28,8 +28,8 @@ const showcaseDots = rpvShowcase?.querySelector("#showcaseDots");
 const showcaseProgress = rpvShowcase?.querySelector("#showcaseProgress");
 
 const defaultPromoSettings = {
-  enabled: true,
-  image: "assets/rpv-banner-reference.jpg",
+  enabled: false,
+  image: "assets/RPV/images/MagneticPolishing5z-z440206550433-ac31af1c8a.webp",
   delay: 4500
 };
 
@@ -259,7 +259,7 @@ const productThai = {
 
 const ui = {
   th: {
-    title: "RPV Industrial Supply | เครื่องขัดผิว วัสดุขัด และอุปกรณ์อุตสาหกรรม",
+    title: "CUTINEO | เครื่องขัดผิว วัสดุขัด และอุปกรณ์อุตสาหกรรม",
     brandSubtitle: "โซลูชันงานขัดผิว",
     navHome: "หน้าแรก",
     navProducts: "สินค้า",
@@ -267,7 +267,7 @@ const ui = {
     navAbout: "เกี่ยวกับเรา",
     navContact: "ติดต่อ",
     quoteButton: "สอบถามราคา",
-    searchEyebrow: "ค้นหาสินค้า RPV",
+    searchEyebrow: "ค้นหาสินค้า CUTINEO",
     heroTitle: "ค้นหาเครื่องจักรและวัสดุขัดที่เหมาะกับงานของคุณ",
     heroText: "ค้นหาจากชื่อสินค้า รุ่น ประเภทเครื่อง หรือวัสดุขัด",
     categoryTitle: "เลือกหมวดสินค้า",
@@ -278,7 +278,7 @@ const ui = {
     productListHint: "ค้นหาและเลือกหมวดเพื่อดูสินค้าที่ตรงกับงานของคุณ",
     allProducts: "สินค้าทั้งหมด",
     showing: (visible) => `พบ ${visible} รายการ`,
-    noResults: "ไม่พบสินค้าที่ค้นหา กรุณาลองใช้คำอื่นหรือสอบถามทีมงาน RPV",
+    noResults: "ไม่พบสินค้าที่ค้นหา กรุณาลองใช้คำอื่นหรือสอบถามทีมงาน CUTINEO",
     detail: "ดูรายละเอียด",
     askPrice: "สอบถามผ่าน LINE",
     productPlaceholder: "สินค้า",
@@ -297,7 +297,7 @@ const ui = {
     footerProducts: "สินค้าทั้งหมด",
     footerAboutLink: "เกี่ยวกับเรา",
     footerContactLink: "ติดต่อเรา",
-    footerCopyright: "© 2026 RPV Industrial Supply Co., Ltd. All rights reserved.",
+    footerCopyright: "© 2026 CUTINEO All rights reserved.",
     modalFeatures: "จุดเด่นที่ยืนยันได้",
     modalMore: "ข้อมูลเพิ่มเติม",
     modalNote: "ยังไม่มีสเปกรายละเอียดหรือราคาที่ตรวจสอบครบถ้วน จึงแสดงเป็น “สอบถามราคา” เพื่อหลีกเลี่ยงข้อมูลผิดพลาด",
@@ -306,7 +306,7 @@ const ui = {
     zoomImage: "ขยายรูป"
   },
   en: {
-    title: "RPV Industrial Supply | Surface Finishing Machines and Industrial Equipment",
+    title: "CUTINEO | Surface Finishing Machines and Industrial Equipment",
     brandSubtitle: "Surface Finishing Solutions",
     navHome: "Home",
     navProducts: "Products",
@@ -314,7 +314,7 @@ const ui = {
     navAbout: "About Us",
     navContact: "Contact",
     quoteButton: "Request Quote",
-    searchEyebrow: "RPV PRODUCT SEARCH",
+    searchEyebrow: "CUTINEO PRODUCT SEARCH",
     heroTitle: "Find the right machines and polishing media for your work",
     heroText: "Search by product name, model, machine type, or polishing media.",
     categoryTitle: "Quick Categories",
@@ -325,7 +325,7 @@ const ui = {
     productListHint: "Search and choose a category to find matching products.",
     allProducts: "All Products",
     showing: (visible) => `Found ${visible} items`,
-    noResults: "No matching products found. Try another keyword or contact the RPV team.",
+    noResults: "No matching products found. Try another keyword or contact the CUTINEO team.",
     detail: "View Details",
     askPrice: "Ask via LINE",
     productPlaceholder: "Product",
@@ -344,7 +344,7 @@ const ui = {
     footerProducts: "All Products",
     footerAboutLink: "About Us",
     footerContactLink: "Contact Us",
-    footerCopyright: "© 2026 RPV Industrial Supply Co., Ltd. All rights reserved.",
+    footerCopyright: "© 2026 CUTINEO All rights reserved.",
     modalFeatures: "Confirmed Highlights",
     modalMore: "More Information",
     modalNote: "Detailed specifications or verified pricing are not yet available, so this item is shown as “Ask for Price” to avoid inaccurate information.",
@@ -454,7 +454,7 @@ Object.assign(ui.th, {
   aboutStoryEyebrow: "ประวัติความเป็นมา",
   aboutStoryTitle: "ผู้เชี่ยวชาญด้านงานขัด พ่นทราย และเตรียมผิวโลหะ",
   aboutStoryText1: "เราคือผู้นำเข้า และตัวแทนจำหน่าย เครื่องขัดโลหะ เครื่องพ่นทราย ทรายพ่น หินขัด เกือบทุกชนิด ทุกประเภท และหลากหลายขนาด ด้วยทีมงานที่มีประสบการณ์ในธุรกิจมากกว่า 20 ปี",
-  aboutStoryText2: "RPV สามารถให้คำแนะนำด้านงานเตรียมผิว ทั้งงานพ่นทราย งานขัด ขัดลบครีบ ลบคม และขัดเงา ในหลายอุตสาหกรรม ตั้งแต่อุตสาหกรรมครัวเรือน ไปจนถึงอุตสาหกรรมขนาดใหญ่ เช่น เครื่องประดับ แม่พิมพ์ ชิ้นส่วนยานยนต์ ก่อสร้าง และปิโตรเลียม",
+  aboutStoryText2: "CUTINEO สามารถให้คำแนะนำด้านงานเตรียมผิว ทั้งงานพ่นทราย งานขัด ขัดลบครีบ ลบคม และขัดเงา ในหลายอุตสาหกรรม ตั้งแต่อุตสาหกรรมครัวเรือน ไปจนถึงอุตสาหกรรมขนาดใหญ่ เช่น เครื่องประดับ แม่พิมพ์ ชิ้นส่วนยานยนต์ ก่อสร้าง และปิโตรเลียม",
   aboutStoryText3: "บริษัทมีความพร้อมในการให้คำปรึกษาและทดสอบชิ้นงานขัด พ่น และเตรียมผิวโลหะอย่างครบวงจร โดยมีสต็อกสินค้าประเภทวัสดุสิ้นเปลืองพร้อมส่ง เพื่อให้บริการได้รวดเร็วและตอบสนองความต้องการของลูกค้าอย่างมีประสิทธิภาพ",
   aboutFactsTitle: "ข้อมูลบริษัท",
   aboutFoundedLabel: "ก่อตั้ง",
@@ -508,12 +508,12 @@ Object.assign(ui.th, {
 });
 
 Object.assign(ui.en, {
-  aboutEyebrow: "ABOUT RPV",
-  aboutHeroText: "RPV Industrial Supply Co., Ltd. imports and distributes metal polishing machines, blasting machines, blasting media, polishing media, and equipment for industrial surface preparation.",
+  aboutEyebrow: "ABOUT CUTINEO",
+  aboutHeroText: "CUTINEO imports and distributes metal polishing machines, blasting machines, blasting media, polishing media, and equipment for industrial surface preparation.",
   aboutStoryEyebrow: "OUR STORY",
   aboutStoryTitle: "Specialists in polishing, blasting, and metal surface preparation",
   aboutStoryText1: "We import and distribute metal polishing machines, blasting machines, blasting media, polishing media, and equipment in a wide range of types and sizes. Our team has more than 20 years of experience in this business.",
-  aboutStoryText2: "RPV advises on surface preparation, including blasting, polishing, deburring, edge finishing, and bright polishing across many industries—from household products to large-scale sectors such as jewelry, molds, automotive parts, construction, and petroleum.",
+  aboutStoryText2: "CUTINEO advises on surface preparation, including blasting, polishing, deburring, edge finishing, and bright polishing across many industries—from household products to large-scale sectors such as jewelry, molds, automotive parts, construction, and petroleum.",
   aboutStoryText3: "We provide end-to-end consultation and workpiece testing for polishing, blasting, and metal surface preparation. Consumable media are stocked and ready to ship, enabling fast and effective service.",
   aboutFactsTitle: "COMPANY FACTS",
   aboutFoundedLabel: "Founded",
@@ -567,7 +567,7 @@ Object.assign(ui.en, {
 });
 
 Object.assign(ui.th, {
-  contactPageTitle: "ติดต่อ RPV",
+  contactPageTitle: "ติดต่อ CUTINEO",
   contactPageIntro: "ส่งรูปชิ้นงาน วัสดุ ปัญหาผิว และผลลัพธ์ที่ต้องการ เพื่อให้ทีมงานช่วยแนะนำเครื่องจักรหรือวัสดุขัดที่เหมาะสม",
   contactPrimaryTitle: "ช่องทางหลัก",
   contactMobileButton: "โทร 086-399-0785",
@@ -576,7 +576,7 @@ Object.assign(ui.th, {
   contactQrTitle: "LINE QR",
   contactQrText: "สแกนเพื่อสอบถามสินค้าและส่งรูปชิ้นงาน",
   contactMapHeading: "แผนที่บริษัท",
-  contactMapText: "RPV Industrial Supply Co., Ltd. ลำโพ บางบัวทอง นนทบุรี",
+  contactMapText: "CUTINEO ลำโพ บางบัวทอง นนทบุรี",
   contactMapsButton: "เปิด Google Maps",
   contactGuideTitle: "ส่งข้อมูลแบบนี้ ทีมงานจะช่วยดูได้เร็วขึ้น",
   contactGuideButton: "เปิด LINE",
@@ -589,7 +589,7 @@ Object.assign(ui.th, {
 });
 
 Object.assign(ui.en, {
-  contactPageTitle: "Contact RPV",
+  contactPageTitle: "Contact CUTINEO",
   contactPageIntro: "Send your part photo, material, surface issue, and target result so our team can recommend the right machine or polishing media.",
   contactPrimaryTitle: "MAIN CONTACT CHANNELS",
   contactMobileButton: "Call 086-399-0785",
@@ -598,7 +598,7 @@ Object.assign(ui.en, {
   contactQrTitle: "LINE QR",
   contactQrText: "Scan to ask about products and send a photo of your workpiece.",
   contactMapHeading: "Company location",
-  contactMapText: "RPV Industrial Supply Co., Ltd., Lam Pho, Bang Bua Thong, Nonthaburi",
+  contactMapText: "CUTINEO, Lam Pho, Bang Bua Thong, Nonthaburi",
   contactMapsButton: "Open Google Maps",
   contactGuideTitle: "Share these details so our team can help faster",
   contactGuideButton: "Open LINE",
@@ -612,7 +612,7 @@ Object.assign(ui.en, {
 
 const showcaseUi = {
   th: {
-    showcaseEyebrow: "RPV INDUSTRIAL SUPPLY · SURFACE FINISHING",
+    showcaseEyebrow: "CUTINEO · SURFACE FINISHING",
     showcaseTitle: "เครื่องจักรและโซลูชันสำหรับงานขัดผิว",
     showcaseText: "เครื่องจักร วัสดุขัด และบริการที่ช่วยให้งานเตรียมผิวของคุณเดินต่อได้อย่างมั่นใจ",
     showcaseHint: "สไลด์จะเปลี่ยนอัตโนมัติ · กดลูกศรเพื่อดูรายการถัดไป",
@@ -622,7 +622,7 @@ const showcaseUi = {
     slide: "สไลด์"
   },
   en: {
-    showcaseEyebrow: "RPV INDUSTRIAL SUPPLY · SURFACE FINISHING",
+    showcaseEyebrow: "CUTINEO · SURFACE FINISHING",
     showcaseTitle: "Machines and solutions for surface finishing",
     showcaseText: "Machines, media, and support for a more reliable surface finishing process.",
     showcaseHint: "Slides change automatically · Use the arrows to browse",
@@ -642,7 +642,7 @@ const showcaseSlides = [
       th: "เริ่มดูระบบเครื่องขัดสำหรับงานลบครีบ ลบคม และเก็บผิวชิ้นงาน",
       en: "Explore polishing systems for deburring, edge finishing, and surface refinement."
     },
-    alt: { th: "เครื่องขัดผิว RPV", en: "RPV polishing machine" },
+    alt: { th: "เครื่องขัดผิว CUTINEO", en: "CUTINEO polishing machine" },
     href: "products.html?group=polishing-machines"
   },
   {
@@ -653,7 +653,7 @@ const showcaseSlides = [
       th: "ดูหมวดงานขัดละเอียดและโซลูชันสำหรับงานผิวที่ต้องการความสม่ำเสมอ",
       en: "Explore fine finishing and surface solutions where consistency matters."
     },
-    alt: { th: "ระบบขัดแม่เหล็ก RPV", en: "RPV magnetic polishing system" },
+    alt: { th: "ระบบขัดแม่เหล็ก CUTINEO", en: "CUTINEO magnetic polishing system" },
     href: "products.html?group=special-polishing"
   },
   {
@@ -664,7 +664,7 @@ const showcaseSlides = [
       th: "เริ่มจากระบบพ่นทรายและอุปกรณ์สำหรับงานเตรียมผิวและงานภาคสนาม",
       en: "Start with blasting systems and equipment for surface preparation and field work."
     },
-    alt: { th: "เครื่องพ่นทราย RPV", en: "RPV blasting equipment" },
+    alt: { th: "เครื่องพ่นทราย CUTINEO", en: "CUTINEO blasting equipment" },
     href: "products.html?group=blasting-system"
   },
   {
@@ -675,7 +675,7 @@ const showcaseSlides = [
       th: "เลือกดูวัสดุพ่นและเม็ดขัดจากหมวดสินค้าที่มีอยู่ในเว็บไซต์",
       en: "Browse blasting media and abrasives from the categories available on the site."
     },
-    alt: { th: "วัสดุทรายพ่น RPV", en: "RPV blasting abrasive" },
+    alt: { th: "วัสดุทรายพ่น CUTINEO", en: "CUTINEO blasting abrasive" },
     href: "products.html?group=blasting-abrasives"
   },
   {
@@ -686,18 +686,18 @@ const showcaseSlides = [
       th: "ดูวัสดุขัดและน้ำยาที่ใช้ร่วมกับกระบวนการขัดผิว",
       en: "Explore media and compounds used alongside surface finishing processes."
     },
-    alt: { th: "หินขัดและน้ำยา RPV", en: "RPV media and compound" },
+    alt: { th: "หินขัดและน้ำยา CUTINEO", en: "CUTINEO media and compound" },
     href: "products.html?group=media-compound"
   },
   {
     image: "assets/RPV/images/GlassBeadsz-z1294738503976-ef60efa805.webp",
-    kicker: { th: "RPV SUPPORT", en: "RPV SUPPORT" },
-    title: { th: "บริการและคำแนะนำจาก RPV", en: "RPV Services & Support" },
+    kicker: { th: "CUTINEO SUPPORT", en: "CUTINEO SUPPORT" },
+    title: { th: "บริการและคำแนะนำจาก CUTINEO", en: "CUTINEO Services & Support" },
     text: {
-      th: "ถ้ายังไม่แน่ใจ ส่งรายละเอียดงานหรือรูปชิ้นงานให้ทีม RPV ช่วยแนะนำได้",
-      en: "If you are not sure where to start, share your work details or part photo with the RPV team."
+      th: "ถ้ายังไม่แน่ใจ ส่งรายละเอียดงานหรือรูปชิ้นงานให้ทีม CUTINEO ช่วยแนะนำได้",
+      en: "If you are not sure where to start, share your work details or part photo with the CUTINEO team."
     },
-    alt: { th: "บริการ RPV", en: "RPV support service" },
+    alt: { th: "บริการ CUTINEO", en: "CUTINEO support service" },
     href: "products.html?group=services"
   }
 ];
@@ -723,7 +723,7 @@ function renderShowcase() {
     <article class="showcase-slide" data-showcase-index="${showcaseIndex}" aria-label="${showcaseCopy("slide")} ${showcaseIndex + 1}: ${title}">
       <span class="showcase-slide-number" aria-hidden="true">${position}</span>
       <div class="showcase-slide-image">
-        <span class="showcase-image-label" aria-hidden="true">RPV INDUSTRIAL SUPPLY</span>
+        <span class="showcase-image-label" aria-hidden="true">CUTINEO</span>
         <img src="${slide.image}" alt="${slide.alt[language] || slide.alt.th}" loading="${showcaseIndex === 0 ? "eager" : "lazy"}" decoding="async"${showcaseIndex === 0 ? ' fetchpriority="high"' : ""}>
       </div>
       <div class="showcase-slide-copy">
@@ -819,7 +819,7 @@ function applyPromoSettings() {
   if (image) {
     image.hidden = !imageSource;
     if (imageSource) image.src = imageSource;
-    image.alt = "โปรโมชั่นสินค้า RPV";
+    image.alt = "โปรโมชั่นสินค้า CUTINEO";
   }
 
   if (promo.enabled === false || !imageSource || previewMode || sessionStorage.getItem("rpvPromoSeen")) return;
@@ -931,8 +931,8 @@ function applyAdminSiteDraft() {
 
       if (pageFile === currentFile) {
         if (page.title) {
-          ui.th.title = `${page.title} | RPV Industrial Supply`;
-          ui.en.title = `${page.title} | RPV Industrial Supply`;
+          ui.th.title = `${page.title} | CUTINEO`;
+          ui.en.title = `${page.title} | CUTINEO`;
           document.title = ui[currentLanguage]?.title || ui.th.title;
         }
         const heroTitle = document.querySelector(".subpage-hero h1, .search-copy h1, .search-copy h2");
@@ -1218,7 +1218,7 @@ function productFeatures(product) {
   return [
     `Product group: ${category}`,
     `Suitable for industrial production and surface finishing work`,
-    `Contact RPV for model selection, sizing, and quotation for ${name}`
+    `Contact CUTINEO for model selection, sizing, and quotation for ${name}`
   ];
 }
 
@@ -1227,15 +1227,6 @@ function watermarkedAssetPath(value) {
   if (!source) return "";
 
   const normalized = source.replace(/^\.\.\//, "");
-  if (normalized.startsWith("assets/RPV/images/")) {
-    const fileName = normalized.split("/").pop();
-    return `assets/rpv-watermarked-pattern/rpv-${fileName}`;
-  }
-
-  if (normalized.startsWith("assets/rpv-watermarked/")) {
-    return normalized.replace("assets/rpv-watermarked/", "assets/rpv-watermarked-pattern/");
-  }
-
   return normalized;
 }
 
@@ -1716,7 +1707,7 @@ function imageMarkup(product) {
 
   return `
     <div class="product-placeholder" role="img" aria-label="${t("noImage")} ${name}">
-      <span>RPV</span>
+      <span>CUTINEO</span>
       <small>${t("productPlaceholder")}</small>
     </div>
   `;
@@ -1884,12 +1875,12 @@ function openProductModal(product) {
   modalContent.innerHTML = `
     <div class="modal-layout">
       <div class="product-image modal-image">
-        <span class="modal-image-label">RPV.CO.TH <i>PRODUCT VIEW</i></span>
+        <span class="modal-image-label">CUTINEO.COM <i>PRODUCT VIEW</i></span>
         ${imageMarkup(product)}
         <button class="image-zoom-trigger" type="button" aria-label="${t("zoomImage")}">⌕ <span>${t("zoomImage")}</span></button>
       </div>
       <div class="modal-copy">
-        <p class="modal-kicker">RPV PRODUCT DETAIL</p>
+        <p class="modal-kicker">CUTINEO PRODUCT DETAIL</p>
         <span class="product-category">${categoryLabel(product.category)}</span>
         <h2>${name}</h2>
         <p class="product-en">${secondaryName}${modelText}</p>

@@ -1,0 +1,29 @@
+{
+  "name": "cutineo-site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "analytics.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:check": "wrangler deploy --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Newwic/RPVWEBSITE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Newwic/RPVWEBSITE/issues"
+  },
+  "homepage": "https://github.com/Newwic/RPVWEBSITE#readme",
+  "devDependencies": {
+    "wrangler": "^4.135.0"
+  }
+}
