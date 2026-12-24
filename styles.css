@@ -2306,7 +2306,7 @@ a[href*="line.me"]:focus-visible {
 
   .nav-toggle {
     position: relative;
-    z-index: 130;
+    z-index: 210;
     display: block;
   }
 
@@ -3217,17 +3217,24 @@ a[href*="line.me"]:focus-visible {
   }
 
   .site-nav {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 6px !important;
     top: 58px !important;
     right: 12px !important;
     bottom: auto !important;
     left: 12px !important;
+    z-index: 200 !important;
     width: auto !important;
-    max-height: calc(100vh - 150px);
-    padding: 10px !important;
+    max-height: calc(100vh - 80px);
+    padding: 12px !important;
+    background: var(--white) !important;
     border: 1px solid var(--line) !important;
-    border-radius: 8px !important;
+    border-radius: 10px !important;
     box-shadow: 0 18px 40px rgba(24, 33, 29, 0.22) !important;
     transform: translateY(-8px) !important;
+    overflow-y: auto !important;
     overflow-x: hidden !important;
   }
 
@@ -3242,14 +3249,16 @@ a[href*="line.me"]:focus-visible {
 
   .site-nav a {
     width: 100%;
+    box-sizing: border-box;
     min-height: 46px;
     padding: 12px 14px !important;
     border-radius: 8px;
     background: #f7faf8;
+    color: var(--ink, #18211d);
   }
 
   .site-nav a + a {
-    margin-top: 6px;
+    margin-top: 0;
   }
 
   .site-nav .nav-dropdown {
@@ -7888,5 +7897,140 @@ body .showcase-viewport {
 
   .modal-actions .button {
     flex-basis: 100%;
+  }
+}
+
+/* === RPV Floating Radial Contact Menu (LINE / FB Blasting / FB Polishing / Call) === */
+.rpv-fab-menu {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 950;
+  width: 64px;
+  height: 64px;
+}
+
+.rpv-fab-main {
+  position: relative;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 54px;
+  padding: 0 12px;
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  border-radius: 999px;
+  background: #06c755;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(6, 199, 85, 0.36);
+  animation: line-float 3.6s ease-in-out infinite;
+  transition: transform 240ms cubic-bezier(.34, 1.56, .64, 1), background 220ms ease, width 220ms ease, height 220ms ease, box-shadow 220ms ease;
+}
+
+.rpv-fab-main:hover,
+.rpv-fab-main:focus-visible {
+  animation-play-state: paused;
+  transform: translateY(-3px) scale(1.06);
+  box-shadow: 0 16px 34px rgba(6, 199, 85, 0.45);
+}
+
+.rpv-fab-menu.is-open .rpv-fab-main {
+  animation: none;
+  width: 58px;
+  height: 58px;
+  padding: 0;
+  background: linear-gradient(135deg, #16865c, #0f5f42);
+  box-shadow: 0 12px 28px rgba(15, 95, 66, 0.42);
+  transform: rotate(90deg) scale(1.02);
+}
+
+.rpv-fab-main-close {
+  display: none;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.rpv-fab-menu.is-open .rpv-fab-main-label {
+  display: none;
+}
+
+.rpv-fab-menu.is-open .rpv-fab-main-close {
+  display: inline-block;
+  transform: rotate(-90deg);
+}
+
+.rpv-fab-item {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border: 2.5px solid #ffffff;
+  border-radius: 50%;
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(10, 30, 20, 0.25);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(0, 0) scale(0.35);
+  transition: transform 380ms cubic-bezier(.34, 1.56, .64, 1), opacity 220ms ease, box-shadow 200ms ease;
+  transition-delay: var(--fab-delay, 0ms);
+}
+
+.rpv-fab-menu.is-open .rpv-fab-item {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(var(--fab-x, 0px), var(--fab-y, -70px)) scale(1);
+}
+
+.rpv-fab-item:hover,
+.rpv-fab-item:focus-visible {
+  z-index: 4;
+  transform: translate(var(--fab-x, 0px), var(--fab-y, -70px)) scale(1.12);
+  box-shadow: 0 14px 28px rgba(10, 30, 20, 0.34);
+}
+
+.rpv-fab-item svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.rpv-fab-tooltip {
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(17, 36, 26, 0.92);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.rpv-fab-line { background: #06c755; }
+.rpv-fab-fb-blast { background: #1877f2; }
+.rpv-fab-fb-polish { background: linear-gradient(135deg, #2563eb, #0d9488); }
+.rpv-fab-phone { background: #16865c; }
+
+@media (max-width: 620px) {
+  .rpv-fab-menu {
+    right: 14px;
+    bottom: 76px;
   }
 }

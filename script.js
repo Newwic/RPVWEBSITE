@@ -2175,3 +2175,126 @@ hydrateSiteDraftFromSupabase();
 hydrateProductsFromSupabase();
 enableSiteDraftRealtime();
 enableProductsRealtime();
+
+
+/* === RPV Floating Radial Contact Menu (LINE / FB Blasting / FB Polishing / Call) === */
+(function initRpvFloatingContactMenu() {
+  if (document.querySelector(".rpv-fab-menu")) return;
+
+  // Replace static single LINE button if present on the page
+  document.querySelectorAll(".floating-line").forEach((el) => el.remove());
+
+  const items = [
+    {
+      cls: "rpv-fab-line",
+      label: "LINE @rpvofficial",
+      href: "https://line.me/ti/p/~@rpvofficial",
+      external: true,
+      svg: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>',
+    },
+    {
+      cls: "rpv-fab-fb-blast",
+      label: "FB พ่นทราย",
+      href: "https://www.facebook.com/rpvblasting/",
+      external: true,
+      svg: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>',
+    },
+    {
+      cls: "rpv-fab-fb-polish",
+      label: "FB ขัดผิว",
+      href: "https://www.facebook.com/rpvpolishing?mibextid=ZbWKwL",
+      external: true,
+      svg: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>',
+    },
+    {
+      cls: "rpv-fab-phone",
+      label: "โทร 086-399-0785",
+      href: "tel:0863990785",
+      external: false,
+      svg: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>',
+    },
+  ];
+
+  // Well-spaced vertical/slight-arc slots above the main button (no overlap on mobile or desktop)
+  const slots = [
+    { x: -6, y: -74 },
+    { x: -12, y: -140 },
+    { x: -8, y: -206 },
+    { x: -2, y: -272 },
+  ];
+
+  const wrap = document.createElement("div");
+  wrap.className = "rpv-fab-menu";
+  wrap.setAttribute("aria-label", "ช่องทางติดต่อ RPV");
+
+  const links = items.map((item) => {
+    const a = document.createElement("a");
+    a.className = `rpv-fab-item ${item.cls}`;
+    a.href = item.href;
+    a.setAttribute("aria-label", item.label);
+    if (item.external) {
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+    }
+    a.innerHTML = `${item.svg}<span class="rpv-fab-tooltip">${item.label}</span>`;
+    wrap.appendChild(a);
+    return a;
+  });
+
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "rpv-fab-main";
+  btn.setAttribute("aria-expanded", "false");
+  btn.setAttribute("aria-label", "เปิดช่องทางติดต่อ RPV");
+  btn.innerHTML = '<span class="rpv-fab-main-label">LINE</span><span class="rpv-fab-main-close" aria-hidden="true">×</span>';
+  wrap.appendChild(btn);
+
+  function shuffle(arr) {
+    const copy = arr.slice();
+    for (let i = copy.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function setOpen(open) {
+    if (open) {
+      // Shuffle vertical order & add playful subtle jitter on each pop-out
+      const randomizedSlots = shuffle(slots);
+      links.forEach((link, idx) => {
+        const slot = randomizedSlots[idx];
+        const jx = Math.round((Math.random() - 0.5) * 14);
+        const jy = Math.round((Math.random() - 0.5) * 8);
+        link.style.setProperty("--fab-x", `${slot.x + jx}px`);
+        link.style.setProperty("--fab-y", `${slot.y + jy}px`);
+        link.style.setProperty("--fab-delay", `${idx * 45}ms`);
+      });
+    } else {
+      links.forEach((link, idx) => {
+        link.style.setProperty("--fab-delay", `${(links.length - 1 - idx) * 25}ms`);
+      });
+    }
+    wrap.classList.toggle("is-open", open);
+    btn.setAttribute("aria-expanded", String(open));
+  }
+
+  btn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    setOpen(!wrap.classList.contains("is-open"));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (wrap.classList.contains("is-open") && !wrap.contains(e.target)) {
+      setOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && wrap.classList.contains("is-open")) {
+      setOpen(false);
+    }
+  });
+
+  document.body.appendChild(wrap);
+})();
